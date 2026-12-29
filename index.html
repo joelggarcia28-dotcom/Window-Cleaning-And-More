@@ -206,86 +206,46 @@ footer {
     color: #333;
 }
 
-/* NEW YEAR 2027 CELEBRATION EFFECT */
-.new-year-celebration {
-    background: linear-gradient(135deg, #171717, #383024, #171717);
+/* SMALL TILTED NEW YEAR 2027 BADGE */
+.promo-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 12px;
+}
+
+.new-year-badge {
+    background: linear-gradient(135deg, #171717, #383024);
     border: 2px solid #d4a52c;
-    border-radius: 10px;
-    padding: 18px 10px;
-    margin-bottom: 22px;
-    overflow: hidden;
-    position: relative;
+    border-radius: 9px;
+    padding: 8px 14px;
+    transform: rotate(7deg);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    flex-shrink: 0;
 }
 
-.new-year-celebration .new-year-title {
+.new-year-badge .new-year-title {
+    display: block;
     color: #ffdf75;
-    font-size: 1.5rem;
+    font-size: 0.7rem;
     font-weight: bold;
-    letter-spacing: 2px;
-    margin: 0;
-    animation: newYearGlow 2s ease-in-out infinite alternate;
+    letter-spacing: 1px;
 }
 
-.new-year-celebration .new-year-number {
+.new-year-badge .new-year-number {
     display: block;
     color: #ffd45c;
-    font-size: 3.5rem;
+    font-size: 1.8rem;
     font-weight: 900;
-    line-height: 1.3;
-    letter-spacing: 5px;
-    text-shadow:
-        0 0 8px rgba(255,215,0,0.8),
-        0 0 20px rgba(255,165,0,0.6);
-    animation: yearGlow 2s ease-in-out infinite alternate;
+    line-height: 1.2;
+    text-shadow: 0 0 8px rgba(255,215,0,0.7);
 }
 
-.new-year-celebration .new-year-message {
-    color: white;
-    font-weight: bold;
-    font-size: 1rem;
-    margin: 5px 0 0;
-}
-
-.new-year-sparkles {
-    font-size: 1.5rem;
-    letter-spacing: 10px;
-    animation: sparkle 1.5s ease-in-out infinite alternate;
-}
-
-@keyframes newYearGlow {
-    from {
-        text-shadow: 0 0 5px rgba(255,215,0,0.3);
-    }
-    to {
-        text-shadow: 0 0 18px rgba(255,215,0,0.9);
-    }
-}
-
-@keyframes yearGlow {
-    from {
-        transform: scale(1);
-        text-shadow: 0 0 8px rgba(255,215,0,0.5);
-    }
-    to {
-        transform: scale(1.04);
-        text-shadow: 0 0 25px rgba(255,165,0,1);
-    }
-}
-
-@keyframes sparkle {
-    from {
-        opacity: 0.5;
-    }
-    to {
-        opacity: 1;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .new-year-celebration,
-    .new-year-celebration * {
-        animation: none;
-    }
+.new-year-badge .new-year-sparkles {
+    color: #ffd45c;
+    font-size: 0.75rem;
+    letter-spacing: 3px;
 }
 
 @media (max-width: 600px) {
@@ -298,12 +258,20 @@ footer {
         font-size: 2rem;
     }
 
-    .new-year-celebration .new-year-title {
-        font-size: 1.15rem;
+    .promo-top {
+        gap: 12px;
     }
 
-    .new-year-celebration .new-year-number {
-        font-size: 2.8rem;
+    .new-year-badge {
+        padding: 6px 9px;
+    }
+
+    .new-year-badge .new-year-title {
+        font-size: 0.6rem;
+    }
+
+    .new-year-badge .new-year-number {
+        font-size: 1.5rem;
     }
 }
 
@@ -383,28 +351,31 @@ Call Now: (385) 465-8281
 <!-- NEW CUSTOMER PROMOTION -->
 <section class="promo-banner">
 
-<!-- NEW YEAR CELEBRATION -->
-<div class="new-year-celebration">
+<div class="promo-top">
 
-<div class="new-year-sparkles">✨ 🎆 ✨</div>
+<div>
+<p><strong>NEW CUSTOMER SPECIAL!</strong></p>
+<h2>30% OFF</h2>
+</div>
 
-<p class="new-year-title">
-HAPPY NEW YEAR!
-</p>
+<!-- NEW YEAR 2027 DECORATION -->
+<div class="new-year-badge">
 
-<span class="new-year-number">2027</span>
+<span class="new-year-sparkles">✨ ✨</span>
 
-<p class="new-year-message">
-A Fresh Year, A Fresh Start!
-</p>
+<span class="new-year-title">
+HAPPY NEW YEAR
+</span>
 
-<div class="new-year-sparkles">🎇 ✨ 🎇</div>
+<span class="new-year-number">
+2027
+</span>
+
+<span class="new-year-sparkles">🎆 ✨</span>
 
 </div>
 
-<p><strong>NEW CUSTOMER SPECIAL!</strong></p>
-
-<h2>30% OFF</h2>
+</div>
 
 <h3>Your First Inside & Outside Window Cleaning!</h3>
 
